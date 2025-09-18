@@ -1,0 +1,108 @@
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+.container {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    background-color: #4a5cb8;
+    color: white;
+    height: 60px;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.nav-menu {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.nav-menu li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-menu a {
+    color: white;
+}
+
+main {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.am {
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #4a5cb8;
+    color: white;
+    height: 30px;
+}
+
+td {
+    height: 30px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    height: 80px;
+    margin-top: 30px;
+    margin-bottom: 0;
+    position: relative;
+    width: 100%;
+}
+
+.contact-info {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    color: white;
+}
+
+.contact-info h3 {
+    color: #4a5cb8;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.contact-info p {
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+.copyright {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: white;
+}
+
+.copyright p {
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
